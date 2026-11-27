@@ -7,12 +7,12 @@ class Bellek < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/bellek-si/bellek/releases/download/v0.6.1/bellek-darwin-arm64.tar.gz"
-      sha256 "b252fee841fb00147bb0a414859c6867cf07d9350ecbb2956755bd51cebe051e"
+      url "https://github.com/bellek-si/bellek/releases/download/v0.7.0/bellek-darwin-arm64.tar.gz"
+      sha256 "51167c5498ac0989a239d9c4ba79d4a008fdcbf4f9ce95a4cfdc3befdb7ea5b2"
     end
     on_intel do
-      url "https://github.com/bellek-si/bellek/releases/download/v0.6.1/bellek-darwin-amd64.tar.gz"
-      sha256 "d44ddb283759318e1aa0cbcdacf5d80bd6164c30fb23b00454c242df754a0424"
+      url "https://github.com/bellek-si/bellek/releases/download/v0.7.0/bellek-darwin-amd64.tar.gz"
+      sha256 "643531579778b9f97f56f6bd7cdd620ee1637808513ce1043e74a45a18c13171"
     end
   end
 
@@ -21,6 +21,6 @@ class Bellek < Formula
   end
 
   test do
-    assert_equal "v0.6.1", shell_output("#{bin}/bellek version").strip
+    assert_equal "v0.7.0", shell_output("#{bin}/bellek version").strip
   end
 end
